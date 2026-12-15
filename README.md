@@ -1,36 +1,51 @@
 <img src="./header.svg" width="100%" alt="thir1yone — Bots, web and deployment">
 
-<p align="center">
-  <a href="https://t.me/thir1yone"><img src="https://img.shields.io/badge/Telegram-%40thir1yone-4864a7?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram @thir1yone"></a>
-  <img src="https://img.shields.io/badge/Открыт_к_заказам-194640?style=for-the-badge" alt="Открыт к заказам">
-</p>
+<p align="center"><img alt="ROLE · Game Developer" src="https://img.shields.io/static/v1?label=ROLE&amp;message=Game%20Developer&amp;color=6958a6&amp;labelColor=253148&amp;style=for-the-badge"> <img alt="ENGINE · Unreal Engine 5" src="https://img.shields.io/static/v1?label=ENGINE&amp;message=Unreal%20Engine%205&amp;color=385a84&amp;labelColor=253148&amp;style=for-the-badge"> <img alt="FOCUS · Games & Servers" src="https://img.shields.io/static/v1?label=FOCUS&amp;message=Games%20%26%20Servers&amp;color=326d75&amp;labelColor=253148&amp;style=for-the-badge"> <img alt="ORDERS · Open" src="https://img.shields.io/static/v1?label=ORDERS&amp;message=Open&amp;color=29735f&amp;labelColor=253148&amp;style=for-the-badge"></p>
 
-<p align="center"><a href="#services">Разработка</a>　·　<a href="#flow">Пример</a>　·　<a href="#stack">Стек</a>　·　<a href="#contact">Контакты</a></p>
+## Обо мне
 
-## Привет, я thir1yone 👋
+Я Артур, **thir1yone**. Делаю игровые механики, ботов и веб-интерфейсы. Берусь и за связку между ними — например, чтобы игрок подал заявку в Mini App, а модератор получил её в Discord.
 
-Делаю ботов и веб-приложения для сообществ и небольших команд. Люблю задачи, где можно связать несколько сервисов. Например, принять заказ в Telegram, сохранить его в базе и передать нужному человеку в Discord.
+## ⚡ Tech Stack
 
-<a id="services"></a>
+<table>
+<tr><th width="50%">🎮 Game Development</th><th width="50%">🚗 GTA V Modding</th></tr>
+<tr><td align="center"><img alt="Unreal Engine 5 · Blueprints" src="https://img.shields.io/static/v1?label=Unreal%20Engine%205&amp;message=Blueprints&amp;color=6453a6&amp;labelColor=253148&amp;style=flat-square"> <img alt="C++ · Gameplay" src="https://img.shields.io/static/v1?label=C%2B%2B&amp;message=Gameplay&amp;color=6453a6&amp;labelColor=253148&amp;style=flat-square"> <img alt="Blender · Assets" src="https://img.shields.io/static/v1?label=Blender&amp;message=Assets&amp;color=6453a6&amp;labelColor=253148&amp;style=flat-square"></td><td align="center"><img alt="RAGE MP · Multiplayer" src="https://img.shields.io/static/v1?label=RAGE%20MP&amp;message=Multiplayer&amp;color=9a5542&amp;labelColor=253148&amp;style=flat-square"> <img alt="CodeWalker · Maps" src="https://img.shields.io/static/v1?label=CodeWalker&amp;message=Maps&amp;color=9a5542&amp;labelColor=253148&amp;style=flat-square"> <img alt="OpenIV · Archives" src="https://img.shields.io/static/v1?label=OpenIV&amp;message=Archives&amp;color=9a5542&amp;labelColor=253148&amp;style=flat-square"></td></tr>
+<tr><th width="50%">🖥️ Game Servers</th><th width="50%">🌐 Web & API</th></tr>
+<tr><td align="center"><img alt="Minecraft · Modpacks" src="https://img.shields.io/static/v1?label=Minecraft&amp;message=Modpacks&amp;color=26736c&amp;labelColor=253148&amp;style=flat-square"> <img alt="Discord · Community" src="https://img.shields.io/static/v1?label=Discord&amp;message=Community&amp;color=26736c&amp;labelColor=253148&amp;style=flat-square"> <img alt="VPS · Hosting" src="https://img.shields.io/static/v1?label=VPS&amp;message=Hosting&amp;color=26736c&amp;labelColor=253148&amp;style=flat-square"></td><td align="center"><img alt="Telegram · Mini Apps" src="https://img.shields.io/static/v1?label=Telegram&amp;message=Mini%20Apps&amp;color=366b9c&amp;labelColor=253148&amp;style=flat-square"> <img alt="Discord · Bots" src="https://img.shields.io/static/v1?label=Discord&amp;message=Bots&amp;color=366b9c&amp;labelColor=253148&amp;style=flat-square"> <img alt="HTML / CSS · Web" src="https://img.shields.io/static/v1?label=HTML%20%2F%20CSS&amp;message=Web&amp;color=366b9c&amp;labelColor=253148&amp;style=flat-square"> <img alt="REST · API" src="https://img.shields.io/static/v1?label=REST&amp;message=API&amp;color=366b9c&amp;labelColor=253148&amp;style=flat-square"></td></tr>
+<tr><th width="50%">🗄️ Databases</th><th width="50%">🛠️ DevOps & Tools</th></tr>
+<tr><td align="center"><img alt="PostgreSQL · Queries" src="https://img.shields.io/static/v1?label=PostgreSQL&amp;message=Queries&amp;color=475a94&amp;labelColor=253148&amp;style=flat-square"> <img alt="SQLite · Embedded" src="https://img.shields.io/static/v1?label=SQLite&amp;message=Embedded&amp;color=475a94&amp;labelColor=253148&amp;style=flat-square"> <img alt="MariaDB · Storage" src="https://img.shields.io/static/v1?label=MariaDB&amp;message=Storage&amp;color=475a94&amp;labelColor=253148&amp;style=flat-square"></td><td align="center"><img alt="Git · Versioning" src="https://img.shields.io/static/v1?label=Git&amp;message=Versioning&amp;color=396d75&amp;labelColor=253148&amp;style=flat-square"> <img alt="Docker · Containers" src="https://img.shields.io/static/v1?label=Docker&amp;message=Containers&amp;color=396d75&amp;labelColor=253148&amp;style=flat-square"> <img alt="Linux · Servers" src="https://img.shields.io/static/v1?label=Linux&amp;message=Servers&amp;color=396d75&amp;labelColor=253148&amp;style=flat-square"> <img alt="HTTPS · Deploy" src="https://img.shields.io/static/v1?label=HTTPS&amp;message=Deploy&amp;color=396d75&amp;labelColor=253148&amp;style=flat-square"></td></tr>
+</table>
 
-## 🧩 Что разрабатываю
+## 🔥 Услуги под заказ
 
-### Telegram и Mini Apps
+### 🖥️ Игровые серверы
 
-- **Боты** для записи, приёма заявок и уведомлений. Пользователь выбирает услугу, отвечает на вопросы и получает подтверждение.
-- **Mini Apps** с каталогом, фильтрами, корзиной и историей заказов. Для команды можно добавить управление товарами и статусами.
+| Услуга | Что получает заказчик |
+| --- | --- |
+| Сборка и запуск | Сервер с выбранным режимом, конфигурацией и инструкцией по запуску. |
+| Скрипты и механики | Команды, игровые события, роли и интеграции под правила проекта. |
+| Плагины и моды | Нужную механику и сборку под согласованную версию игры. |
+| Оптимизация | Разбор просадок по профилю нагрузки и замеры до и после изменений. |
+| Администрирование | Настроенные права, резервное копирование и мониторинг сервера. |
 
-### Discord и Minecraft
+### 🎮 Игры и графика
 
-- **Discord** — заявки на вступление, приватные тикеты, выдача ролей и права доступа к каналам.
-- **Minecraft** — сборки под конкретную версию игры, подбор модов и новые механики под задумку сервера.
+| Услуга | Что получает заказчик |
+| --- | --- |
+| Прототип в UE5 | Играбельную сцену, в которой можно проверить управление и основную механику. |
+| Контент для GTA V | Подготовку и интеграцию транспорта, интерьеров или других ассетов в сборку. |
+| Модели и рендеры | Игровой объект с текстурами или рендер для обложки проекта. |
 
-### Сайты и запуск
+### 🌐 Веб, боты и инфраструктура
 
-- **Веб** — от визитки с примерами работ до кабинета, где команда разбирает входящие заявки.
-- **VPS / VDS** — в проект можно включить размещение приложения, подключение домена и настройку HTTPS.
-
-<a id="flow"></a>
+| Услуга | Что получает заказчик |
+| --- | --- |
+| Сайт или Mini App | Визитку, каталог, личный кабинет или панель управления. |
+| Telegram и Discord | Бота для записи, заказов, тикетов или уведомлений. |
+| Базы данных | Схему хранения, миграции и подключение к приложению. |
+| Автоматизация | Скрипт для импорта, конвертации или обработки данных. |
+| Развёртывание | Запуск на VPS/VDS, подключение домена и настройку HTTPS. |
 
 ## ⚡ Как это работает
 
@@ -47,28 +62,8 @@
 
 </details>
 
-<a id="stack"></a>
+## 📡 Контакты
 
-## 🛠 Стек и инструменты
-
-**Платформы**
-
-![Telegram](https://img.shields.io/badge/Telegram-182338?style=for-the-badge&logo=telegram&logoColor=50bbff) ![Discord](https://img.shields.io/badge/Discord-182338?style=for-the-badge&logo=discord&logoColor=979aff)
-
-**Хранение данных**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-182338?style=for-the-badge&logo=postgresql&logoColor=a0b7ff) ![MariaDB](https://img.shields.io/badge/MariaDB-182338?style=for-the-badge&logo=mariadb&logoColor=a0b7ff) ![SQLite](https://img.shields.io/badge/SQLite-182338?style=for-the-badge&logo=sqlite&logoColor=a0b7ff)
-
-**Разработка и запуск**
-
-![Git](https://img.shields.io/badge/Git-182338?style=for-the-badge&logo=git&logoColor=ff987a) ![Docker](https://img.shields.io/badge/Docker-182338?style=for-the-badge&logo=docker&logoColor=64c2ff) ![GitHub](https://img.shields.io/badge/GitHub-182338?style=for-the-badge&logo=github&logoColor=ffffff)
-
-Использую ИИ-инструменты для прототипирования и разработки.
-
-<a id="contact"></a>
-
-## 📡 Связаться со мной
-
-По проектам пишите в **[Telegram](https://t.me/thir1yone)**. Для первого сообщения хватит пары строк о задаче и желаемом сроке. Если есть похожий бот или сайт, приложите ссылку и расскажите, что в нём понравилось.
-
-[![Telegram](https://img.shields.io/badge/Telegram-269fd9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/thir1yone) [![Twitch](https://img.shields.io/badge/Twitch-8251d6?style=for-the-badge&logo=twitch&logoColor=white)](https://twitch.tv/thir1yone) [![Steam](https://img.shields.io/badge/Steam-283c56?style=for-the-badge&logo=steam&logoColor=white)](https://steamcommunity.com/id/thir1yone/) [![YouTube](https://img.shields.io/badge/YouTube-bd354f?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@thir1yone)
+<p align="center"><a href="https://t.me/thir1yone"><img alt="Telegram · @thir1yone" src="https://img.shields.io/static/v1?label=Telegram&amp;message=%40thir1yone&amp;color=2477a0&amp;labelColor=253148&amp;style=for-the-badge"></a></p>
+<p align="center">Расскажи, что собираешь и какая часть нужна от меня. Если есть референс или текущая сборка, приложи ссылку.</p>
+<p align="center"><a href="https://github.com/thir1yone">GitHub</a>　·　<a href="https://twitch.tv/thir1yone">Twitch</a>　·　<a href="https://steamcommunity.com/id/thir1yone/">Steam</a>　·　<a href="https://youtube.com/@thir1yone">YouTube</a></p>
