@@ -1,14 +1,16 @@
 <img src="./header.svg" width="100%" alt="thir1yone — Bots, web and deployment">
 
 
+
+
 <p align="center"><img alt="ROLE · Game Developer" src="https://img.shields.io/static/v1?label=ROLE&amp;message=Game%20Developer&amp;color=6958a6&amp;labelColor=253148&amp;style=for-the-badge"> <img alt="ENGINES · Godot / Unity / Unreal" src="https://img.shields.io/static/v1?label=ENGINES&amp;message=Godot%20%2F%20Unity%20%2F%20Unreal&amp;color=385a84&amp;labelColor=253148&amp;style=for-the-badge"> <img alt="FOCUS · Games & Servers" src="https://img.shields.io/static/v1?label=FOCUS&amp;message=Games%20%26%20Servers&amp;color=326d75&amp;labelColor=253148&amp;style=for-the-badge"> <img alt="ORDERS · Open" src="https://img.shields.io/static/v1?label=ORDERS&amp;message=Open&amp;color=29735f&amp;labelColor=253148&amp;style=for-the-badge"></p>
 
 
-## Обо мне
 
-Разрабатываю игры и серверные системы на Godot, Unity и Unreal Engine. Также делаю ботов и Mini Apps для Telegram и Discord.
 
 ## ⚡ Tech Stack
+
+
 
 
 <table>
@@ -18,3 +20,4 @@
 <tr><td align="center"><img alt="Minecraft · Modpacks" src="https://img.shields.io/static/v1?label=Minecraft&amp;message=Modpacks&amp;color=26736c&amp;labelColor=253148&amp;style=flat-square"> <img alt="Discord · Community" src="https://img.shields.io/static/v1?label=Discord&amp;message=Community&amp;color=26736c&amp;labelColor=253148&amp;style=flat-square"> <img alt="VPS · Hosting" src="https://img.shields.io/static/v1?label=VPS&amp;message=Hosting&amp;color=26736c&amp;labelColor=253148&amp;style=flat-square"></td><td align="center"><img alt="Telegram · Mini Apps" src="https://img.shields.io/static/v1?label=Telegram&amp;message=Mini%20Apps&amp;color=366b9c&amp;labelColor=253148&amp;style=flat-square"> <img alt="Discord · Bots" src="https://img.shields.io/static/v1?label=Discord&amp;message=Bots&amp;color=366b9c&amp;labelColor=253148&amp;style=flat-square"> <img alt="HTML / CSS · Web" src="https://img.shields.io/static/v1?label=HTML%20%2F%20CSS&amp;message=Web&amp;color=366b9c&amp;labelColor=253148&amp;style=flat-square"> <img alt="REST · API" src="https://img.shields.io/static/v1?label=REST&amp;message=API&amp;color=366b9c&amp;labelColor=253148&amp;style=flat-square"></td></tr>
 <tr><th width="50%">🗄️ Databases</th><th width="50%">🛠️ DevOps & Tools</th></tr>
 <tr><td align="center"><img alt="PostgreSQL · Queries" src="https://img.shields.io/static/v1?label=PostgreSQL&amp;message=Queries&amp;color=475a94&amp;labelColor=253148&amp;style=flat-square"> <img alt="SQLite · Embedded" src="https://img.shields.io/static/v1?label=SQLite&amp;message=Embedded&amp;color=475a94&amp;labelColor=253148&amp;style=flat-square"> <img alt="MariaDB · Storage" src="https://img.shields.io/static/v1?label=MariaDB&amp;message=Storage&amp;color=475a94&amp;labelColor=253148&amp;style=flat-square"></td><td align="center"><img alt="Git · Versioning" src="https://img.shields.io/static/v1?label=Git&amp;message=Versioning&amp;color=396d75&amp;labelColor=253148&amp;style=flat-square"> <img alt="Docker · Containers" src="https://img.shields.io/static/v1?label=Docker&amp;message=Containers&amp;color=396d75&amp;labelColor=253148&amp;style=flat-square"> <img alt="Linux · Servers" src="https://img.shields.io/static/v1?label=Linux&amp;message=Servers&amp;color=396d75&amp;labelColor=253148&amp;style=flat-square"> <img alt="HTTPS · Deploy" src="https://img.shields.io/static/v1?label=HTTPS&amp;message=Deploy&amp;color=396d75&amp;labelColor=253148&amp;style=flat-square"></td></tr>
+
