@@ -1,29 +1,29 @@
 <div align="center">
-
-# thir1yone
-
-**Telegram-боты · Mini Apps · Discord · Веб**
-
-[Обсудить проект в Telegram](https://t.me/thir1yone)
-
+  <img src="./header.svg" width="900" alt="thir1yone — Bots, web and deployment">
+  <br><br>
+  <a href="https://t.me/thir1yone"><img src="https://img.shields.io/badge/Telegram-Написать-4263a8?style=for-the-badge&logo=telegram&logoColor=white" alt="Написать в Telegram"></a>
 </div>
 
-## Чем могу помочь
+### Боты и Mini Apps
 
-| Направление | Что можно сделать |
-| --- | --- |
-| **Telegram** | Бот для заявок и уведомлений, Mini App с каталогом, формами или личным кабинетом. |
-| **Discord** | Бот с тикетами и модерацией, настройка каналов, ролей и прав доступа. |
-| **Веб** | Сайт-визитка, лендинг или небольшой интерфейс под конкретную задачу. |
-| **Minecraft** | Сборка под нужную версию игры или мод с новой механикой. |
-| **Развёртывание** | По задаче включаю в проект запуск на VPS/VDS, настройку домена и HTTPS. |
+Telegram-боты для заявок и уведомлений. Mini Apps с каталогом и формами. Discord-боты с тикетами и модерацией, настройка ролей и каналов.
 
-## Инструменты
+### Веб и развёртывание
 
-- **Код и развёртывание** — Git, Docker, VPS/VDS.
-- **Данные** — SQLite, PostgreSQL, MariaDB.
-- **Рабочий процесс** — использую ИИ-инструменты для прототипов и разработки.
+Сайты-визитки, лендинги и небольшие веб-приложения. По задаче включаю в проект запуск на VPS/VDS, настройку домена и HTTPS.
 
-## Сотрудничество
+### Minecraft
 
-Открыт к заказам. [Напишите в Telegram](https://t.me/thir1yone), что хотите запустить и к какому сроку. Обсудим объём работы и формат передачи проекта.
+Сборки под нужную версию игры и моды под конкретную механику.
+
+---
+
+**Инструменты**
+
+![Git](https://img.shields.io/badge/Git-182338?style=flat-square&logo=git&logoColor=9baeff)
+![Docker](https://img.shields.io/badge/Docker-182338?style=flat-square&logo=docker&logoColor=9baeff)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-182338?style=flat-square&logo=postgresql&logoColor=9baeff)
+![SQLite](https://img.shields.io/badge/SQLite-182338?style=flat-square&logo=sqlite&logoColor=9baeff)
+![MariaDB](https://img.shields.io/badge/MariaDB-182338?style=flat-square&logo=mariadb&logoColor=9baeff)
+
+Открыт к заказам. [Обсудить задачу](https://t.me/thir1yone)
